@@ -1,0 +1,123 @@
+{
+ "schema": "cain42.rsi.trinity.v1",
+ "study": "RSI-LOOP-1",
+ "generated_at": "2026-12-04T15:59:48Z",
+ "wall_s": 0.88,
+ "concurrent": true,
+ "members": {
+  "FALSEWORK": {
+   "tool": "FALSEWORK",
+   "ok": true,
+   "grade": "REAL",
+   "blocking": 0,
+   "by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 10
+   }
+  },
+  "KEYSTONE": {
+   "tool": "KEYSTONE",
+   "ok": true,
+   "before_failed": true,
+   "after_all_passed": true,
+   "isolated": true
+  },
+  "PROOFLOOP": {
+   "tool": "PROOFLOOP",
+   "ok": true,
+   "status": {
+    "schema": "cain42.proofloop.live.status.v1",
+    "now": "2026-12-04T15:59:48Z",
+    "today": {
+     "runs": 14,
+     "confirmed": 13,
+     "visitor_runs": 0,
+     "fixes": 0,
+     "fixes_holding": 0,
+     "ai_fixes": 0,
+     "ai_fixes_holding": 0,
+     "ai_fixes_unproven": 0,
+     "reference_fixes": 0,
+     "reference_fixes_holding": 0
+    },
+    "all_time": {
+     "runs": 416,
+     "confirmed": 366,
+     "visitor_runs": 0,
+     "sample_runs": 416,
+     "fixes": 13,
+     "fixes_holding": 6,
+     "fixes_failing": 3,
+     "fixes_unproven": 4,
+     "ai_fixes": 12,
+     "ai_fixes_holding": 5,
+     "ai_fixes_unproven": 4,
+     "reference_fixes": 1,
+     "reference_fixes_holding": 1,
+     "languages": [
+      "c",
+      "cpp",
+      "go",
+      "java",
+      "javascript",
+      "python",
+      "rust",
+      "typescript"
+     ],
+     "language_count": 8,
+     "last_run": {
+      "run_id": "pl-live-af7ac09b67d31c61",
+      "at": "2026-12-04T13:05:06Z",
+      "verdict": "EXPLOIT_CONFIRMED",
+      "language": "c",
+      "origin": "sample"
+     }
+    },
+    "records_total": 429,
+    "waiting": 0,
+    "load": [
+     28.67,
+     44.72,
+     35.17
+    ],
+    "load_limit": 40.0,
+    "visitor_code_enabled": true,
+    "self_test": {
+     "schedule": "hourly at minute 5",
+     "origin": "sample",
+     "note": "our own curated samples; customer runs are marked visitor"
+    },
+    "ai": {
+     "model": "claude-opus-5-5",
+     "live_flag": true,
+     "last_attempt": null
+    },
+    "limits": {
+     "sample_runs_per_hour": 20,
+     "visitor_runs_per_hour": 4,
+     "ai_fixes_per_hour": 2,
+     "codebase_scans_per_hour": 3,
+     "evolve_runs_per_hour": 1,
+     "codebase_max_files": 400,
+     "codebase_max_bytes": 3145728,
+     "daily_runs": 400,
+     "daily_ai_fixes": 25,
+     "max_code_bytes": 20000,
+     "sandbox": "systemd scope MemoryMax=2G TasksMax=128 CPUQuota=200% RuntimeMaxSec=170; witnesses in bwrap, no network, read-only filesystem"
+    },
+    "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d"
+   },
+   "error": ""
+  }
+ },
+ "trinity_gate": "PASS",
+ "honesty": [
+  "three tools ran concurrently",
+  "FALSEWORK grades fabrication, not truth",
+  "KEYSTONE proves one named fix",
+  "PROOFLOOP is live; a 503 is not a pass",
+  "a green Trinity does not establish AGI"
+ ]
+}

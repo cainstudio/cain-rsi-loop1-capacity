@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.rsi_loop1.summary.v1",
+ "cells": {
+  "24|EVOLVED|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|EVOLVED|1": {
+   "mean": 3.9,
+   "n": 60
+  },
+  "24|EVOLVED|2": {
+   "mean": 7.8667,
+   "n": 60
+  },
+  "24|FROZEN|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|FROZEN|1": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|FROZEN|2": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|RANDOM|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|RANDOM|1": {
+   "mean": 3.4167,
+   "n": 60
+  },
+  "24|RANDOM|2": {
+   "mean": 7.7833,
+   "n": 60
+  },
+  "24|ORACLE|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "24|ORACLE|1": {
+   "mean": 8.6667,
+   "n": 60
+  },
+  "24|ORACLE|2": {
+   "mean": 16.8667,
+   "n": 60
+  },
+  "36|EVOLVED|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|EVOLVED|1": {
+   "mean": 3.9,
+   "n": 60
+  },
+  "36|EVOLVED|2": {
+   "mean": 7.8667,
+   "n": 60
+  },
+  "36|FROZEN|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|FROZEN|1": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|FROZEN|2": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|RANDOM|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|RANDOM|1": {
+   "mean": 3.6833,
+   "n": 60
+  },
+  "36|RANDOM|2": {
+   "mean": 8.2,
+   "n": 60
+  },
+  "36|ORACLE|0": {
+   "mean": 0.9167,
+   "n": 60
+  },
+  "36|ORACLE|1": {
+   "mean": 8.6667,
+   "n": 60
+  },
+  "36|ORACLE|2": {
+   "mean": 16.8667,
+   "n": 60
+  }
+ },
+ "rows": 1440,
+ "seeds": 60,
+ "caps": [
+  24,
+  36
+ ],
+ "arms": [
+  "EVOLVED",
+  "FROZEN",
+  "RANDOM",
+  "ORACLE"
+ ],
+ "gens": 3,
+ "sealed_evaluations": 46080,
+ "wall_s": 19.98
+}

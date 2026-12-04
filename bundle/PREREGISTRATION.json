@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.rsi_loop1.prereg.v1",
+ "study": "RSI-LOOP-1",
+ "title": "Does the RSI loop compound at capacity?",
+ "frozen_at": "2026-12-04T15:50:43.761420Z",
+ "salt_commitment": "3f9c31fe48bbf1cc050e9d0411004431d40368617fdf103abd561e56c08202a3",
+ "follows": {
+  "study": "RSI-CAP-1",
+  "finding": "composable capacity, not depth, is the ceiling"
+ },
+ "design": {
+  "substrate": "6 permutations on 16 points; depth-4 targets; pair macros",
+  "caps": [
+   24,
+   36
+  ],
+  "seeds": 60,
+  "generations": 3,
+  "K_per_generation": 6,
+  "sealed_n": 32,
+  "arms": [
+   "EVOLVED",
+   "FROZEN",
+   "RANDOM",
+   "ORACLE"
+  ],
+  "rows": 1440,
+  "sealed_evaluations": 46080
+ },
+ "hypotheses": {
+  "H1_compounding_at_capacity": {
+   "cap": 36,
+   "sesoi_tasks": 2.0,
+   "contrast": "EVOLVED(gen2) - FROZEN(gen2)"
+  },
+  "H2_capacity_gain": {
+   "sesoi_tasks": 3.0,
+   "contrast": "EVOLVED(36,gen2) - EVOLVED(24,gen2)"
+  },
+  "H3_selection_beats_random": {
+   "cap": 36,
+   "sesoi_tasks": 2.0,
+   "contrast": "EVOLVED(gen2) - RANDOM(gen2)"
+  },
+  "H4_oracle_bound": {
+   "cap": "all"
+  },
+  "H5_frozen_is_flat": {
+   "cap": "all",
+   "contrast": "FROZEN(gen2) - FROZEN(gen0)"
+  }
+ },
+ "falsifiers": {
+  "H1": "EVOLVED(gen2) - FROZEN(gen2) < 2",
+  "H2": "EVOLVED(36) - EVOLVED(24) < 3",
+  "H3": "EVOLVED - RANDOM < 2",
+  "H4": "ORACLE < any arm",
+  "H5": "FROZEN(gen2) != FROZEN(gen0)"
+ },
+ "power": {
+  "paired_unit": "one seed",
+  "n_pairs": 60,
+  "sesoi_tasks": 2.0,
+  "note": "MDE80 reported; no MDE, no seal (RSD-1 gate)."
+ },
+ "prediction": "the loop compounds at capacity only if selection is a real lever; CAP-1 measured a null for selection, so a tie with RANDOM is a publishable outcome.",
+ "deviations": [
+  {
+   "id": "D1",
+   "what": "the first draft let generation 0 fill the whole capacity, so generations 1-2 had no slots and compounding was null by construction",
+   "fix": "each generation admits at most K=6 pairs; generation 0 admits K",
+   "when": "before any sealed result existed; fresh salt generated after the fix"
+  }
+ ],
+ "honesty": [
+  "constructed substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}

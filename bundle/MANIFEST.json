@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.evidence.manifest.v1",
+ "bundle": "rsi-loop1-capacity-2026-12-04",
+ "study": "RSI-LOOP-1",
+ "files": {
+  "ANALYSIS.json": "8083b62aa0220c4844e313a06a3d25b0918d91758c5d9520d62dec64d0b0f5a2",
+  "PREREGISTRATION.json": "fc1207ea3ef6f1ae90e10fc693064cd3682f73e4014f73458e225472e23f3920",
+  "README.md": "506f2f11a05961d1349e47f735e75417b728a7668314bb6d5acec58ce561aad2",
+  "ROWS.jsonl": "d657a053132d4667ef41707342a9890b7f7532e4bce598d0966a852ea1e1ecbe",
+  "RSI_LOOP1_TAMPER.json": "7fa3b7840d853eff117f8dec62d9cd272fd58a2019da1a10d66aa655ef1e9b7e",
+  "RSI_LOOP1_TRINITY.json": "327c2e0aad3771e94aff4ef9ef2650f2b41d145e1360abdc2de958656a865e91",
+  "SALTS.json": "aa3afeeff838142321c3e124093f26d85ccb7a7726022044fb0ebb07b9169530",
+  "SALT_COMMITMENT.txt": "94aff757499dcc9619d29dbe8924bfb01a7bc5059808d3ea8430d58e5bd043d1",
+  "SUMMARY.json": "cf1af03737fc3b52ee91de562ceb846d92b72f07c42753fbb030ea72f6f0baab",
+  "verify_loop1_offline.py": "695fccda662559ee59047ce670fbfbab602da4b527a40e194406cc598be04865"
+ }
+}

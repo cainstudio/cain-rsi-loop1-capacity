@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.rsi_loop1.analysis.v1",
+ "study": "RSI-LOOP-1",
+ "generated_at": "2026-12-04T15:51:04.409405Z",
+ "cells": {
+  "24|EVOLVED|0": 0.9167,
+  "24|EVOLVED|1": 3.9,
+  "24|EVOLVED|2": 7.8667,
+  "24|FROZEN|0": 0.9167,
+  "24|FROZEN|1": 0.9167,
+  "24|FROZEN|2": 0.9167,
+  "24|RANDOM|0": 0.9167,
+  "24|RANDOM|1": 3.4167,
+  "24|RANDOM|2": 7.7833,
+  "24|ORACLE|0": 0.9167,
+  "24|ORACLE|1": 8.6667,
+  "24|ORACLE|2": 16.8667,
+  "36|EVOLVED|0": 0.9167,
+  "36|EVOLVED|1": 3.9,
+  "36|EVOLVED|2": 7.8667,
+  "36|FROZEN|0": 0.9167,
+  "36|FROZEN|1": 0.9167,
+  "36|FROZEN|2": 0.9167,
+  "36|RANDOM|0": 0.9167,
+  "36|RANDOM|1": 3.6833,
+  "36|RANDOM|2": 8.2,
+  "36|ORACLE|0": 0.9167,
+  "36|ORACLE|1": 8.6667,
+  "36|ORACLE|2": 16.8667
+ },
+ "hypotheses": {
+  "H1_compounding_at_capacity": {
+   "mean_diff": 6.95,
+   "sd_diff": 2.5407,
+   "wins": 60,
+   "losses": 0,
+   "n": 60,
+   "sign_p_one_sided": 0.0,
+   "sesoi": 2.0,
+   "mde80": 0.8156,
+   "decision": "CONFIRMED"
+  },
+  "H2_capacity_gain": {
+   "mean_diff": 0,
+   "sd_diff": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "n": 60,
+   "sign_p_one_sided": 1.0,
+   "sesoi": 3.0,
+   "mde80": 0.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  "H3_selection_beats_random": {
+   "mean_diff": -0.3333,
+   "sd_diff": 3.1336,
+   "wins": 22,
+   "losses": 31,
+   "n": 60,
+   "sign_p_one_sided": 0.91551109,
+   "sesoi": 2.0,
+   "mde80": 1.0059,
+   "decision": "INFORMATIVE_NULL"
+  },
+  "H5_frozen_is_flat": {
+   "mean_diff": 0,
+   "sd_diff": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "n": 60,
+   "sign_p_one_sided": 1.0,
+   "sesoi": 0.5,
+   "mde80": 0.0,
+   "decision": "INFORMATIVE_NULL"
+  },
+  "H4_oracle_bound": {
+   "violations": [],
+   "decision": "CONFIRMED"
+  }
+ },
+ "verdicts": {
+  "H1_compounding_at_capacity": "CONFIRMED",
+  "H2_capacity_gain": "INFORMATIVE_NULL",
+  "H3_selection_beats_random": "INFORMATIVE_NULL",
+  "H5_frozen_is_flat": "INFORMATIVE_NULL",
+  "H4_oracle_bound": "CONFIRMED"
+ },
+ "verdict": "LOOP_COMPOUNDS_AT_CAPACITY_PARTIAL",
+ "finding": "At cap 36 the loop's final generation differs from frozen by 6.95 tasks and from random by -0.33 tasks.",
+ "counts": {
+  "rows": 1440,
+  "sealed_evaluations": 46080,
+  "hypotheses_supported": 1,
+  "hypotheses_total": 3
+ },
+ "limit": "Constructed permutation substrate; deterministic; the ORACLE uses sealed labels and is an upper bound only inside the declared pair grammar; one host; same team; 0 external attestations."
+}
